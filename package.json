@@ -1,0 +1,13 @@
+{
+  "name": "books-api",
+  "version": "1.0.0",
+  "description": "REST API to manage a list of books using Node.js and Express (in-memory storage)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
